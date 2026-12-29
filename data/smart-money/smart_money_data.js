@@ -1,3 +1,3 @@
-// Auto-generated — 2026-12-28 17:29 UTC
+// Auto-generated — 2026-12-29 15:36 UTC
 const WHALE_DAILY_DATA = [];
 const WHALE_TOP_TOKENS = [];
